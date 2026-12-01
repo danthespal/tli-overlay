@@ -58,25 +58,25 @@
       {
         "group": "Boss Whisper",
         "minRarity": "purple",
-        "p": 0.103
+        "p": 0.102
       },
       {
         "group": "Wealth",
         "minRarity": "white",
-        "p": 0.254
+        "p": 0.256
       },
       {
         "group": "Wealth",
         "minRarity": "blue",
-        "p": 0.272
+        "p": 0.273
       },
       {
         "group": "Wealth",
         "minRarity": "purple",
-        "p": 0.162
+        "p": 0.161
       }
     ],
-    "doubledRate": 0.173,
+    "doubledRate": 0.171,
     "tieFraction": 0.03
   },
   "goals": {
@@ -110,10 +110,10 @@
     ]
   },
   "calibration": {
-    "time": "2026-11-28T19:19:26.547Z",
-    "chests": 93,
-    "screens": 745,
-    "flames": 692,
+    "time": "2026-11-30T17:03:23.081Z",
+    "chests": 94,
+    "screens": 753,
+    "flames": 696,
     "salvaged": 219
   }
 }
